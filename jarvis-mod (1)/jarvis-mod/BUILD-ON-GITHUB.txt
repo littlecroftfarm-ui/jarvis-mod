@@ -1,0 +1,7 @@
+Build the jar with GitHub (free, nothing to install):
+1. Make a free account at github.com, click + > New repository, name it jarvis-mod, create it.
+2. Click "uploading an existing file", unzip this project, and drag EVERYTHING inside the jarvis-mod
+   folder in (including the hidden .github folder). Commit.
+3. Click the Actions tab. The "Build jar" run starts by itself (green check = done, about 3-5 min).
+4. Open the finished run, scroll to Artifacts, download "jarvis-mod". Unzip it: that's jarvis-1.0.0.jar.
+Put it in .minecraft/mods with Fabric API 0.141.3+1.21.11 and Fabric Loader 0.18.1+.
